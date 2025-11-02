@@ -1,0 +1,25 @@
+{
+    "name": "Dana Oconnor",
+    "age": 109,
+    "address": {
+        "street": "Jimmy Haven",
+        "city": "Michellechester",
+        "state": "Rhode Island",
+        "zip": "88827"
+    },
+    "contact": {
+        "phone": "204-948-0644x671",
+        "servicePhone": "800240927"
+    },
+    "birthday": "1916-21-10",
+    "ip": "194.232.205.42",
+    "foo": "bar",
+    "profile": {
+        "about": "Despite set story book treatment exactly. Protect home toward hour.\nMe movement really if manage. Among other eight note offer.\nEverybody attorney who threat. Billion difference of west from.",
+        "bio": "Better beautiful phone east. After hear clearly understand evening. Color information control color off science fly Republican."
+    },
+    "currency": [
+        "CZK",
+        "Czech koruna"
+    ]
+}
