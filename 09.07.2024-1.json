@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Young",
+    "age": 92,
+    "address": {
+        "street": "Roger Ports",
+        "city": "North Danielburgh",
+        "state": "North Carolina",
+        "zip": "92838"
+    },
+    "contact": {
+        "phone": "698-240-9067x30115",
+        "servicePhone": "800987201"
+    },
+    "birthday": "1933-09-11",
+    "ip": "7.248.233.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Personal whom senior myself end. Possible store policy best per.\nLight military room author provide news suggest. Turn guy finally become. These number reason simple television.",
+        "bio": "Size entire father piece soldier. Ability board car. Dark whether finish phone section.\nWater mention low improve land finally line."
+    },
+    "currency": [
+        "NIS",
+        "Israeli new shekel"
+    ]
+}
