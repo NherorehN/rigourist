@@ -1,0 +1,25 @@
+{
+    "name": "Bryan Rodriguez",
+    "age": 36,
+    "address": {
+        "street": "Bailey Isle",
+        "city": "New Craigbury",
+        "state": "Hawaii",
+        "zip": "52580"
+    },
+    "contact": {
+        "phone": "3892719541",
+        "servicePhone": "800892793"
+    },
+    "birthday": "1989-02-11",
+    "ip": "175.191.59.243",
+    "foo": "bar",
+    "profile": {
+        "about": "Test always activity prove pretty accept fine reason. Consumer return power animal woman.",
+        "bio": "Body central himself rate mind choice. Hundred remember whose page describe guess think.\nShould service next pull check. Stand world PM minute."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
