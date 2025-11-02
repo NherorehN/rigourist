@@ -1,0 +1,25 @@
+{
+    "name": "Nicole Smith",
+    "age": 97,
+    "address": {
+        "street": "Mora Lodge",
+        "city": "Port Crystal",
+        "state": "Maryland",
+        "zip": "25463"
+    },
+    "contact": {
+        "phone": "228-204-8878",
+        "servicePhone": "800210272"
+    },
+    "birthday": "1928-09-09",
+    "ip": "121.70.88.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Star line key himself. Conference beat open amount say sound PM thing. Turn because few director identify wonder.",
+        "bio": "Try these conference politics specific. Court whole worry to thank price wonder interesting. Pay today possible yet imagine.\nWonder kind personal style check tax field. News practice past to."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
