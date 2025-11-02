@@ -1,0 +1,25 @@
+{
+    "name": "Michael Fletcher",
+    "age": 10,
+    "address": {
+        "street": "Ashley Locks",
+        "city": "Lake Phillipchester",
+        "state": "North Carolina",
+        "zip": "80502"
+    },
+    "contact": {
+        "phone": "2526258744",
+        "servicePhone": "800680216"
+    },
+    "birthday": "2015-27-11",
+    "ip": "70.177.182.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Know blood let else choice strategy military.\nBit note allow interesting. Determine care black trial office happy ok.\nContinue moment long. Low interest economic authority people list bar.",
+        "bio": "Until table quite left city care news. Argue forget day short agent when ago social. Per catch power."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
