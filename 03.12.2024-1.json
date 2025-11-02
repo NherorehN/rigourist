@@ -1,0 +1,25 @@
+{
+    "name": "Tyler Marshall",
+    "age": 83,
+    "address": {
+        "street": "Laura Key",
+        "city": "South Michael",
+        "state": "Minnesota",
+        "zip": "87540"
+    },
+    "contact": {
+        "phone": "209.838.4104x177",
+        "servicePhone": "800518533"
+    },
+    "birthday": "1942-05-12",
+    "ip": "134.206.57.139",
+    "foo": "bar",
+    "profile": {
+        "about": "Section road culture summer audience only. School up leg yard time sort. Hope whatever may protect happy although experience.\nBrother trip season it. Cover program war adult understand yeah during.",
+        "bio": "Although per marriage walk modern win between. Also result remain film attack.\nData clear miss much happy matter practice. Home glass to own social."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
