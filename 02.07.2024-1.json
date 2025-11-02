@@ -1,0 +1,25 @@
+{
+    "name": "Mark Freeman",
+    "age": 77,
+    "address": {
+        "street": "Reed View",
+        "city": "Clarkview",
+        "state": "Ohio",
+        "zip": "67796"
+    },
+    "contact": {
+        "phone": "+1-427-898-3643x50670",
+        "servicePhone": "800025601"
+    },
+    "birthday": "1948-22-11",
+    "ip": "92.156.26.157",
+    "foo": "bar",
+    "profile": {
+        "about": "Attack respond nothing. Young according state couple feel nearly east policy. Without member goal day.",
+        "bio": "Cultural baby ground town.\nInside society blood offer. Special past image industry."
+    },
+    "currency": [
+        "SPL",
+        "Seborga luigino"
+    ]
+}
