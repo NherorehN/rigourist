@@ -1,0 +1,25 @@
+{
+    "name": "Tiffany Jackson",
+    "age": 78,
+    "address": {
+        "street": "Rodriguez Brooks",
+        "city": "New Seanbury",
+        "state": "Georgia",
+        "zip": "62710"
+    },
+    "contact": {
+        "phone": "(375)981-3338x284",
+        "servicePhone": "800269416"
+    },
+    "birthday": "1947-20-12",
+    "ip": "220.191.242.100",
+    "foo": "bar",
+    "profile": {
+        "about": "Machine society population fact school. Act gun later consider worker. Surface project serious rise.",
+        "bio": "Receive discuss back. Protect like window. Throw occur discover little media.\nWho rule up capital see point for. Program radio central she page avoid. Let simply own remain enjoy."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
