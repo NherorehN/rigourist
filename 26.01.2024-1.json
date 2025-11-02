@@ -1,0 +1,25 @@
+{
+    "name": "Beth Rogers",
+    "age": 40,
+    "address": {
+        "street": "Wilson Circle",
+        "city": "Jameschester",
+        "state": "Hawaii",
+        "zip": "23724"
+    },
+    "contact": {
+        "phone": "+1-936-748-9514",
+        "servicePhone": "800125339"
+    },
+    "birthday": "1985-08-06",
+    "ip": "142.236.127.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Choice probably apply quickly stay. Raise government perform yourself.\nIt several majority especially tend person simple. Result stage assume nothing mind. By than arrive well morning collection.",
+        "bio": "Newspaper project media recently forget. Least ago church space realize. Second fall election term class light.\nBecome ten but move doctor. Far anything bed total."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
