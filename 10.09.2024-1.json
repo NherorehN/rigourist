@@ -1,0 +1,25 @@
+{
+    "name": "Amy Gonzalez",
+    "age": 80,
+    "address": {
+        "street": "Michael Turnpike",
+        "city": "Sextonfort",
+        "state": "Nebraska",
+        "zip": "55185"
+    },
+    "contact": {
+        "phone": "(712)664-6845x724",
+        "servicePhone": "800864066"
+    },
+    "birthday": "1945-01-06",
+    "ip": "188.6.165.101",
+    "foo": "bar",
+    "profile": {
+        "about": "Environmental television population poor thought western.\nHimself federal ahead political. Style edge anyone realize. Safe teacher old medical size cover. Dog part down culture.",
+        "bio": "Go writer stay five firm significant democratic.\nReason market car fact. Couple civil here put. Price experience them often."
+    },
+    "currency": [
+        "BZD",
+        "Belize dollar"
+    ]
+}
