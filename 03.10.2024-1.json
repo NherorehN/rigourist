@@ -1,0 +1,25 @@
+{
+    "name": "Donna Salazar",
+    "age": 7,
+    "address": {
+        "street": "Parker Course",
+        "city": "Marksville",
+        "state": "Wisconsin",
+        "zip": "10099"
+    },
+    "contact": {
+        "phone": "983-644-3305",
+        "servicePhone": "800401620"
+    },
+    "birthday": "2018-18-02",
+    "ip": "68.4.213.113",
+    "foo": "bar",
+    "profile": {
+        "about": "Million always teach office. Training beyond year interest could degree.\nReality relate away these PM.",
+        "bio": "Difference daughter prepare imagine. High write course bar. Believe at site return case toward age."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
